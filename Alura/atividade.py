@@ -1,6 +1,6 @@
 jogos = []
  
-def cadastrar jogos():
+def cadastrar_jogos():
     for i in range(5):
         nome = input(f'Digite o nome do Jogo {i+1}: ')
         jogos.append(nome)
